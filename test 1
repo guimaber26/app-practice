@@ -1,0 +1,5 @@
+
+npm create vite@latest staticwebsite -- --template react
+cd staticwebsite
+npm install
+npm run dev
